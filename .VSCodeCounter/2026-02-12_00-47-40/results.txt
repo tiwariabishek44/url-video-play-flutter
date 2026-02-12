@@ -1,0 +1,69 @@
+Date : 2026-02-12 00:47:40
+Directory : /home/master-x/Desktop/update/video_play_url/lib
+Total : 24 files,  2087 codes, 532 comments, 390 blanks, all 3009 lines
+
+Languages
++----------+------------+------------+------------+------------+------------+
+| language | files      | code       | comment    | blank      | total      |
++----------+------------+------------+------------+------------+------------+
+| Dart     |         24 |      2,087 |        532 |        390 |      3,009 |
++----------+------------+------------+------------+------------+------------+
+
+Directories
++------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                       | files      | code       | comment    | blank      | total      |
++------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                          |         24 |      2,087 |        532 |        390 |      3,009 |
+| . (Files)                                                                                                  |          1 |         75 |          4 |         13 |         92 |
+| core                                                                                                       |          6 |        105 |         30 |         33 |        168 |
+| core/constants                                                                                             |          2 |         21 |         17 |         12 |         50 |
+| core/debug                                                                                                 |          1 |         47 |          4 |         13 |         64 |
+| core/di                                                                                                    |          1 |         23 |          5 |          3 |         31 |
+| core/network                                                                                               |          2 |         14 |          4 |          5 |         23 |
+| features                                                                                                   |         17 |      1,907 |        498 |        344 |      2,749 |
+| features/feed                                                                                              |          9 |        928 |        202 |        163 |      1,293 |
+| features/feed/controllers                                                                                  |          4 |        427 |        150 |        106 |        683 |
+| features/feed/data                                                                                         |          1 |        143 |         12 |         16 |        171 |
+| features/feed/data/repositories                                                                            |          1 |        143 |         12 |         16 |        171 |
+| features/feed/domain                                                                                       |          2 |         76 |         15 |         14 |        105 |
+| features/feed/domain/entities                                                                              |          1 |         61 |         11 |          9 |         81 |
+| features/feed/domain/repositories                                                                          |          1 |         15 |          4 |          5 |         24 |
+| features/feed/pages                                                                                        |          1 |        106 |         12 |         11 |        129 |
+| features/feed/widgets                                                                                      |          1 |        176 |         13 |         16 |        205 |
+| features/splash                                                                                            |          2 |         92 |         20 |         17 |        129 |
+| features/video                                                                                             |          6 |        887 |        276 |        164 |      1,327 |
+| features/video/controllers                                                                                 |          2 |        278 |        128 |         69 |        475 |
+| features/video/pages                                                                                       |          1 |        141 |         47 |         11 |        199 |
+| features/video/widgets                                                                                     |          3 |        468 |        101 |         84 |        653 |
++------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| filename                                                                                                   | language | code       | comment    | blank      | total      |
++------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
+| /home/master-x/Desktop/update/video_play_url/lib/core/constants/app_constants.dart                         | Dart     |         15 |         16 |         10 |         41 |
+| /home/master-x/Desktop/update/video_play_url/lib/core/constants/feed_type.dart                             | Dart     |          6 |          1 |          2 |          9 |
+| /home/master-x/Desktop/update/video_play_url/lib/core/debug/memory_monitor.dart                            | Dart     |         47 |          4 |         13 |         64 |
+| /home/master-x/Desktop/update/video_play_url/lib/core/di/initial_bindings.dart                             | Dart     |         23 |          5 |          3 |         31 |
+| /home/master-x/Desktop/update/video_play_url/lib/core/network/api_client.dart                              | Dart     |          4 |          2 |          1 |          7 |
+| /home/master-x/Desktop/update/video_play_url/lib/core/network/connectivity_service.dart                    | Dart     |         10 |          2 |          4 |         16 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/controllers/feed_controller.dart            | Dart     |        123 |         36 |         24 |        183 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/controllers/home_feed_controller.dart       | Dart     |         38 |         17 |         15 |         70 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/controllers/prefetch_scheduler.dart         | Dart     |        167 |         53 |         36 |        256 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/controllers/scroll_state_manager.dart       | Dart     |         99 |         44 |         31 |        174 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/data/repositories/feed_repository_impl.dart | Dart     |        143 |         12 |         16 |        171 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/domain/entities/feed_item.dart              | Dart     |         61 |         11 |          9 |         81 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/domain/repositories/feed_repository.dart    | Dart     |         15 |          4 |          5 |         24 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/pages/home_feed_page.dart                   | Dart     |        106 |         12 |         11 |        129 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/feed/widgets/feed_item_card.dart                 | Dart     |        176 |         13 |         16 |        205 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/splash/splash_controller.dart                    | Dart     |         47 |         13 |         13 |         73 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/splash/splash_page.dart                          | Dart     |         45 |          7 |          4 |         56 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/video/controllers/playback_manager.dart          | Dart     |        184 |         93 |         42 |        319 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/video/controllers/video_player_pool.dart         | Dart     |         94 |         35 |         27 |        156 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/video/pages/video_detail_page.dart               | Dart     |        141 |         47 |         11 |        199 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/video/widgets/video_card.dart                    | Dart     |        110 |         36 |         16 |        162 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/video/widgets/video_overlay.dart                 | Dart     |        236 |         40 |         37 |        313 |
+| /home/master-x/Desktop/update/video_play_url/lib/features/video/widgets/visibility_tracker.dart            | Dart     |        122 |         25 |         31 |        178 |
+| /home/master-x/Desktop/update/video_play_url/lib/main.dart                                                 | Dart     |         75 |          4 |         13 |         92 |
+| Total                                                                                                      |          |      2,087 |        532 |        390 |      3,009 |
++------------------------------------------------------------------------------------------------------------+----------+------------+------------+------------+------------+
